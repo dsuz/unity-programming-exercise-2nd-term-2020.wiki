@@ -11,3 +11,6 @@ Program.cs の中に課題 (Exercise) 07~12 があります。これらを解き
 1. **zip ファイルは必ず展開する**こと
 2. 必ず **.sln ファイルを開く**こと
     - **.cs ファイルや .csproj ファイルをダブルクリックして開いてはいけません**
+
+**参考**
+- [Paiza C# 入門編6 メソッドを理解しよう](https://paiza.jp/works/cs/primer/beginner-cs6)
