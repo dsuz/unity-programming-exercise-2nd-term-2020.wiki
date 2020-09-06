@@ -2,3 +2,5 @@
 - [[2nd-week]] - 関数
 - [[3rd-week]] - オブジェクトを動かす, 2D Raycast, Layer
 - [[4th-week]] - トラブルシューティング、デバッグ
+- [[5th-week]] - クラス 1
+- [[6th-week]] - クラス 2
