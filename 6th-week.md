@@ -18,7 +18,7 @@
 
 以下の用語については教科書に説明があるので、索引を調べて解説を学ぶこと。
 
-1. 継承 - クラスの機能を引き継いで
+1. 継承 - クラスの機能を引き継いで新しいクラスを作ること
    - Unity では MonoBehaviour と[イベント等のインターフェイス](https://docs.unity3d.com/ja/2018.4/ScriptReference/EventSystems.IBeginDragHandler.html)を継承をする時に使う
 2. 多態性 - 同じ関数でも状況によって異なる処理をすること
    - 隠蔽
