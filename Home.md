@@ -1,4 +1,4 @@
-[1st term](https://github.com/dsuz/unity-programming-exercise-1st-term-2020/wiki) に戻る。
+[第１ターム](https://github.com/dsuz/unity-programming-exercise-1st-term-2020/wiki) に戻る
 
 - [[1st-week]] - オブジェクトの操作
 - [[2nd-week]] - 関数
@@ -7,4 +7,4 @@
 - [[5th-week]] - クラス
 - [[6th-week]] - 継承、多態性、名前空間
 
-[3rd term](https://github.com/dsuz/unity-programming-exercise-3rd-term-2020/wiki) につづく。
+[第３ターム](https://github.com/dsuz/unity-programming-exercise-3rd-term-2020/wiki) につづく
